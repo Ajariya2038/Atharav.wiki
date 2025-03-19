@@ -8,10 +8,32 @@ Make sure to enable the location from the taskbar before starting.
 # Tasks:
 ## How to install Blinkit
 * Android
+1. Open the play store.
+2. Search for Blinkit.
+3. Select blinkit application.
+4. Tap install.
 * IOS
-### Android:
-
-#### Open the Play Store
-#Search the Blinlkit
-
-
+1. Open the App store.# 
+2. Search for blinkit.
+3. Search blinkit application.
+4. Tap Get.
+## How to login blinkit?
+1. Open blinkit application.
+2. Enter the mobile number.
+3. Tap on generate OTP.
+4. Enter OTP.
+## How to order in blinkit?
+1. Search for a product in search bar.
+2. Select the item you want to order.
+3. Tap on add to cart.
+4. Click on view cart.
+## How to select location?
+1. Click on select delivery location.
+2. Tap Add new location.
+3. Tap add new address.  
+4. Fill the details.
+5. Save address.
+## How to place order?
+1. Tap on pay using.
+2. Select any payment option.
+3. Click on place order.
