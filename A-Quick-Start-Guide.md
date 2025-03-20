@@ -37,3 +37,5 @@ Make sure to enable the location from the taskbar before starting.
 1. Tap on pay using.
 2. Select any payment option.
 3. Click on place order.
+# Result:
+Yours order has been placed successfully.
