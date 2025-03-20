@@ -13,7 +13,7 @@ Make sure to enable the location from the taskbar before starting.
 3. Select blinkit application.
 4. Tap install.
 * IOS
-1. Open the App store.# 
+1. Open the App store. 
 2. Search for blinkit.
 3. Search blinkit application.
 4. Tap Get.
@@ -25,7 +25,7 @@ Make sure to enable the location from the taskbar before starting.
 ## How to order in blinkit?
 1. Search for a product in search bar.
 2. Select the item you want to order.
-3. Tap on add to cart.
+3. Tap on add.
 4. Click on view cart.
 ## How to select location?
 1. Click on select delivery location.
