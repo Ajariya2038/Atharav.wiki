@@ -20,7 +20,7 @@ Make sure to enable the location from the taskbar before starting.
 ## How to login blinkit?
 1. Open blinkit application.
 2. Enter the mobile number.
-
+![](https://github.com/Ajariya2038/Atharav/blob/main/Screenshot_20250320_235718.jpg)
 3. Tap on generate OTP.
 4. Enter OTP.
 ## How to order in blinkit?
