@@ -28,10 +28,11 @@ Make sure to enable the location from the taskbar before starting.
 1. Search for a product in search bar.
 ![](https://github.com/Ajariya2038/Atharav/blob/main/Screenshot_20250320_235750.jpg)
 2. Select the item you want to order.
-
+![](https://github.com/Ajariya2038/Atharav/blob/main/Screenshot_20250321_000138.jpg)
 3. Tap on add.
 ![](https://github.com/Ajariya2038/Atharav/blob/main/s.jpg)
 4. Click on view cart.
+![](https://github.com/Ajariya2038/Atharav/blob/main/
 ## How to select location?
 1. Click on select delivery location.
 2. Tap Add new location.
