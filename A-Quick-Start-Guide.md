@@ -36,13 +36,11 @@ Make sure to enable the location from the taskbar before starting.
 ## How to select location?
 1. Click on select delivery location.
 ![](https://github.com/Ajariya2038/Atharav/blob/main/Screenshot_20250321_000302.jpg)
-2. Tap Add new location.
-![](https://github.com/Ajariya2038/Atharav/blob/main/
-3. Tap add new address.
+2. Tap add new address.
 ![](https://github.com/Ajariya2038/Atharav/blob/main/Screenshot_20250321_000231.jpg)
-4. Fill the details.
+3. Fill the details.
 ![](https://github.com/Ajariya2038/Atharav/blob/main/Screenshot_20250321_000314.jpg)
-5. Save address.
+4. Save address.
 ![](https://github.com/Ajariya2038/Atharav/blob/main/s2.jpg)
 ## How to place order?
 1. Tap on pay using.
