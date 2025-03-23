@@ -32,7 +32,7 @@ Make sure to enable the location from the taskbar before starting.
 3. Tap on add.
 ![](https://github.com/Ajariya2038/Atharav/blob/main/s.jpg)
 4. Click on view cart.
-![](https://github.com/Ajariya2038/Atharav/blob/main/
+![](https://github.com/Ajariya2038/Atharav/blob/main/Screenshot_20250320_235823.jpg)
 ## How to select location?
 1. Click on select delivery location.
 2. Tap Add new location.
