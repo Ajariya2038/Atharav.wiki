@@ -43,9 +43,13 @@ Make sure to enable the location from the taskbar before starting.
 4. Fill the details.
 ![](https://github.com/Ajariya2038/Atharav/blob/main/Screenshot_20250321_000314.jpg)
 5. Save address.
+![](https://github.com/Ajariya2038/Atharav/blob/main/s2.jpg)
 ## How to place order?
 1. Tap on pay using.
+![](https://github.com/Ajariya2038/Atharav/blob/main/s1.jpg)
 2. Select any payment option.
+![](https://github.com/Ajariya2038/Atharav/blob/main/Screenshot_20250321_000314.jpg)
 3. Click on place order.
+![](https://github.com/Ajariya2038/Atharav/blob/main/Screenshot_20250321_000314.jpg)
 # Result:
 Yours order has been placed successfully.
