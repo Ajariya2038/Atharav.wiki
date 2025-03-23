@@ -26,6 +26,7 @@ Make sure to enable the location from the taskbar before starting.
 4. Enter OTP.
 ## How to order in blinkit?
 1. Search for a product in search bar.
+![](https://github.com/Ajariya2038/Atharav/blob/main/Screenshot_20250320_235750.jpg)
 2. Select the item you want to order.
 3. Tap on add.
 4. Click on view cart.
