@@ -41,7 +41,7 @@ Make sure to enable the location from the taskbar before starting.
 3. Tap add new address.
 ![](https://github.com/Ajariya2038/Atharav/blob/main/Screenshot_20250321_000231.jpg)
 4. Fill the details.
-![](https://github.com/Ajariya2038/Atharav/blob/main/
+![](https://github.com/Ajariya2038/Atharav/blob/main/Screenshot_20250321_000314.jpg)
 5. Save address.
 ## How to place order?
 1. Tap on pay using.
